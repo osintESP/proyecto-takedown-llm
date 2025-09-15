@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+alembic
+python-dotenv
+celery
+redis
+httpx
+jinja2
+rq
+pytest
